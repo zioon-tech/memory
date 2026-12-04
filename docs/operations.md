@@ -24,3 +24,5 @@
 生产 SQLite 必须位于本地持久磁盘。备份采用 `apps/memory-service/scripts/backup.ts` 的 SQLite backup API；同时保留对象存储版本。不要直接复制运行中的 DB/WAL，也不要将 SQLite WAL 放到 NAS。
 
 部署、域名、systemd、云身份与回滚记录由私有 `infra` 维护。`/health` 检查本地进程和数据库；`/ready` 还检查存储与身份依赖。
+
+统一 Admin 只检查 Memory 服务健康与统一账户注册来源，不查询账户文件汇总。此次 Admin 改版无需给 Memory 增加专用统计接口或凭据。

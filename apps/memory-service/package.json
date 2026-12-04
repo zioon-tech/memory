@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "start": "bun src/main.ts",
-    "verify": "bun test tests/gateway.integration.test.ts",
+    "verify": "bun test tests/*.integration.test.ts",
     "probe:oss": "bun scripts/probe-oss.ts"
   },
   "dependencies": {
